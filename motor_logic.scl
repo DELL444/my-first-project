@@ -1,0 +1,1 @@
+电机启停逻辑（自保持电路） "Motor" := ("Start" OR "Motor") AND NOT "Stop"; 按下 Start → Motor 得电并自保持；按下 Stop → Motor 断电
